@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498278314672",
+    "project_id": "medico-731c0",
+    "storage_bucket": "medico-731c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498278314672:android:6775c979476ddf93e80175",
+        "android_client_info": {
+          "package_name": "com.example.namer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPjZ_7BJOcdJ8caMHQhRm0su2pQODfLpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
