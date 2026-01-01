@@ -1,10 +1,15 @@
-# namer_app
+# Multi Agent Medical Response System
 
 A new Flutter project.
 
 ## Getting Started
 
 This project is a starting point for a Flutter application.
+
+Install flutter and dart
+Also install flutter extensions in VS code
+run the command flutter pub get
+then run flutter run dev with an attached emulator running or your android phone connected to your PC in developer mode.
 
 A few resources to get you started if this is your first Flutter project:
 
